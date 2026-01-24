@@ -15,4 +15,4 @@ RUN apt update && apt upgrade -y \
     && apt clean
 
 
-CMD ["/sbin/init"]
+CMD ["sleep", "infinity"]
