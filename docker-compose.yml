@@ -1,0 +1,55 @@
+version: "3.9"
+
+networks:
+  corp_net:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.30.0.0/24
+
+services:
+  
+  firewall:
+    build: ./firewall
+    container_name: srv2-firewall
+    privileged: true
+    command: sleep infinity
+    networks:
+      corp_net:
+        ipv4_address: 172.30.0.1
+
+  srv1_ldap:
+    build: ./srv1-ldap-samba
+    container_name: srv1-ldap-samba
+    networks:
+      corp_net:
+        ipv4_address: 172.30.0.10
+    volumes:
+      - ./volumes/ldap:/data
+  
+  srv3_mail:
+    build: ./srv3-smtp-antivirus
+    container_name: srv3-smtp
+    networks:
+      corp_net:
+        ipv4_address: 172.30.0.20
+    volumes:
+      - ./volumes/mail:/mail
+
+  srv4_db:
+    build: ./srv4-database
+    container_name: srv4-database
+    networks:
+      corp_net:
+        ipv4_address: 172.30.0.30
+    volumes:
+      - ./volumes/database:/var/lib/db
+
+  srv5_logs_ntp:
+    build: ./srv5-logs-ntp
+    container_name: srv5-logs-ntp
+    networks:
+      corp_net:
+        ipv4_address: 172.30.0.40
+    volumes:
+      - ./volumes/logs:/logs
