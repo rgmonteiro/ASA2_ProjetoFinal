@@ -1,0 +1,9 @@
+server_host = srv1-ldap-samba
+server_port = 389
+version = 3
+bind = yes
+bind_dn = cn=admin,dc=turismo,dc=local
+bind_pw = Sup@TIADM
+search_base = ou=users,dc=turismo,dc=local
+query_filter = (uid=%u)
+result_attribute = uid

@@ -1,0 +1,16 @@
+# AUTO-GENERATED FILE - DO NOT EDIT!! Use ldapmodify.
+# CRC32 c45a4fbc
+dn: cn=config
+objectClass: olcGlobal
+cn: config
+olcArgsFile: /var/run/slapd/slapd.args
+olcLogLevel: none
+olcPidFile: /var/run/slapd/slapd.pid
+olcToolThreads: 1
+structuralObjectClass: olcGlobal
+entryUUID: ab9803f0-8d95-1040-80a5-136037e79ec2
+creatorsName: cn=config
+createTimestamp: 20260124172715Z
+entryCSN: 20260124172715.299096Z#000000#000#000000
+modifiersName: cn=config
+modifyTimestamp: 20260124172715Z

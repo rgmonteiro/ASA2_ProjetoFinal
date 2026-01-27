@@ -1,0 +1,9 @@
+server_host = srv1-ldap-samba
+search_base = ou=aliases,dc=turismo,dc=local
+version = 3
+bind = yes
+bind_dn = cn=admin,dc=turismo,dc=local
+bind_pw = Sup@TIADM
+
+query_filter = (cn=%u)
+result_attribute = member

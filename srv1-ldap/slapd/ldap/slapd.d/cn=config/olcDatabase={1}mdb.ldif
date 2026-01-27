@@ -1,0 +1,27 @@
+# AUTO-GENERATED FILE - DO NOT EDIT!! Use ldapmodify.
+# CRC32 de113b33
+dn: olcDatabase={1}mdb
+objectClass: olcDatabaseConfig
+objectClass: olcMdbConfig
+olcDatabase: {1}mdb
+olcDbDirectory: /var/lib/ldap
+olcSuffix: dc=turismo,dc=local
+olcAccess: {0}to attrs=userPassword by self write by anonymous auth by * none
+olcAccess: {1}to attrs=shadowLastChange by self write by * read
+olcAccess: {2}to * by * read
+olcLastMod: TRUE
+olcRootDN: cn=admin,dc=turismo,dc=local
+olcRootPW:: e1NTSEF9L0RYVnd5ZlNLQ1o4U1NVTWhZZGdUUlM2U2RVR1Z3aEo=
+olcDbCheckpoint: 512 30
+olcDbIndex: objectClass eq
+olcDbIndex: cn,uid eq
+olcDbIndex: uidNumber,gidNumber eq
+olcDbIndex: member,memberUid eq
+olcDbMaxSize: 1073741824
+structuralObjectClass: olcMdbConfig
+entryUUID: ab997e24-8d95-1040-80ae-136037e79ec2
+creatorsName: cn=admin,cn=config
+createTimestamp: 20260124172715Z
+entryCSN: 20260124172715.308867Z#000000#000#000000
+modifiersName: cn=admin,cn=config
+modifyTimestamp: 20260124172715Z

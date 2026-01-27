@@ -1,0 +1,14 @@
+# AUTO-GENERATED FILE - DO NOT EDIT!! Use ldapmodify.
+# CRC32 86e46c3e
+dn: cn=module{0}
+objectClass: olcModuleList
+cn: module{0}
+olcModulePath: /usr/lib/ldap
+olcModuleLoad: {0}back_mdb
+structuralObjectClass: olcModuleList
+entryUUID: ab98ef36-8d95-1040-80ad-136037e79ec2
+creatorsName: cn=admin,cn=config
+createTimestamp: 20260124172715Z
+entryCSN: 20260124172715.305211Z#000000#000#000000
+modifiersName: cn=admin,cn=config
+modifyTimestamp: 20260124172715Z
