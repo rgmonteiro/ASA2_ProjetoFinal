@@ -51,4 +51,8 @@ services:
     networks:
       - corp_net
     volumes:
-      - ./volumes/logs:/logs
+    - ./srv5-logs-ntp/volumes:/var/log/remote
+    ports:
+      - "514:514/udp"
+      - "514:514/tcp"
+      - "123:123/udp"
