@@ -1,0 +1,2 @@
+http_proxy=http://srv2-firewall:3128
+https_proxy=http://srv2-firewall:3128
