@@ -221,7 +221,7 @@ SHOW DATABASES;
 ### E‑mail
 
 ```bash
-telnet srv3-mail 25
+telnet srv3-smtp 25
 ```
 
 ### Logs
@@ -251,4 +251,4 @@ Toda a solução é **reproduzível, modular e escalável**, atendendo plenament
 ---
 
 📌 **Autor:** Raquel Grilo Monteiro
-📚 **Disciplina:** Administração de Sistemas Abertos II
+📚 **Disciplina:** Administração Avançada  de Serviços de Rede
