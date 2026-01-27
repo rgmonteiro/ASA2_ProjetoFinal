@@ -2,17 +2,20 @@ FROM debian:12
 
 ENV DEBIAN_FRONTEND=noninteractive
 
-RUN apt update && apt upgrade -y \
-    && apt install -y \
+RUN apt update && apt install -y \
     systemd \
+    iputils-ping \ 
+    iptables \
     iproute2 \
     iputils-ping \
-    net-tools \
-    nano \
-    procps \
     rsyslog \
     cron \
-    && apt clean
+    net-tools \
+    procps \
+    nano
 
+COPY firewall.sh /usr/local/bin/firewall.sh
 
-CMD ["sleep", "infinity"]
+RUN chmod +x /usr/local/bin/firewall.sh
+
+CMD ["/usr/local/bin/firewall.sh"]
